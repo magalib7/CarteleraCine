@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.0.final using JasperReports Library version 6.20.0-2bc7ab61c56f459e8176eb05c7705e145cd400ad  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="ReportPeliculas" pageWidth="661" pageHeight="842" columnWidth="621" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f676c551-8b79-4945-bc6e-b39a0401e0b2">
+	<property name="com.jaspersoft.studio.data.sql.tables">
+		<![CDATA[Y29tcGxlam8ucGVsaWN1bGEgQVMgLDE4NCwxMTAsNWU4OTQxMDQtZDgzNy00NzZjLWFjMGItZWZj
+MTg5MmMxYzJiOw==]]>
+	</property>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="ConexionCine"/>
+	<property name="com.jaspersoft.studio.unit." value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageHeight" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.pageWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.topMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.bottomMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.leftMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.rightMargin" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnWidth" value="pixel"/>
+	<property name="com.jaspersoft.studio.unit.columnSpacing" value="pixel"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT id_pelicula,
+	titulo,
+	estudio_selec,
+	genero_selec,
+	idioma_selec,
+	clasif_selec
+FROM complejo.pelicula]]>
+	</queryString>
+	<field name="id_pelicula" class="java.lang.Integer">
+		<property name="com.jaspersoft.studio.field.name" value="id_pelicula"/>
+		<property name="com.jaspersoft.studio.field.label" value="id_pelicula"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelicula"/>
+	</field>
+	<field name="titulo" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="titulo"/>
+		<property name="com.jaspersoft.studio.field.label" value="titulo"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelicula"/>
+	</field>
+	<field name="estudio_selec" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="estudio_selec"/>
+		<property name="com.jaspersoft.studio.field.label" value="estudio_selec"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelicula"/>
+	</field>
+	<field name="genero_selec" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="genero_selec"/>
+		<property name="com.jaspersoft.studio.field.label" value="genero_selec"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelicula"/>
+	</field>
+	<field name="idioma_selec" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="idioma_selec"/>
+		<property name="com.jaspersoft.studio.field.label" value="idioma_selec"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelicula"/>
+	</field>
+	<field name="clasif_selec" class="java.lang.String">
+		<property name="com.jaspersoft.studio.field.name" value="clasif_selec"/>
+		<property name="com.jaspersoft.studio.field.label" value="clasif_selec"/>
+		<property name="com.jaspersoft.studio.field.tree.path" value="pelicula"/>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="112" splitType="Stretch">
+			<staticText>
+				<reportElement x="180" y="30" width="419" height="50" uuid="72e26a60-8d31-4b89-9b14-9df219f4db10"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Calibri" size="30" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Listado de películas registradas]]></text>
+			</staticText>
+			<image>
+				<reportElement x="0" y="0" width="120" height="111" uuid="4c098287-8bd7-4a88-985e-d2fbd6f36e70"/>
+				<imageExpression><![CDATA["C:\\Users\\magali\\OneDrive\\Imagens\\Capturas de pantalla\\Captura de pantalla 2024-12-13 181404.png"]]></imageExpression>
+			</image>
+			<textField pattern="MMMMM dd, yyyy">
+				<reportElement x="370" y="90" width="109" height="20" uuid="c52ca36e-5f72-43e6-a24e-1807e84a5bb8"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="330" y="90" width="40" height="20" uuid="a5f90db6-5055-40c4-b518-b193f047d9fb"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<text><![CDATA[Fecha:]]></text>
+			</staticText>
+			<textField pattern="HH:mm">
+				<reportElement x="480" y="90" width="80" height="20" uuid="07f7e31c-4a1a-48ad-852f-3696e5932fa4"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="61" splitType="Stretch">
+			<staticText>
+				<reportElement x="250" y="20" width="110" height="20" uuid="3ba1442b-1e87-4c8f-8ef8-b18953de993c"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<text><![CDATA[Estudio]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="20" width="70" height="20" uuid="028b445a-9ba4-4f72-bfff-2c963f6ab0e2"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<text><![CDATA[Id_Película]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="80" y="20" width="160" height="20" uuid="d21a925a-3099-4aab-b3d3-8793e14ed888"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<text><![CDATA[Título]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="370" y="20" width="90" height="20" uuid="959240a8-e01e-40f6-8668-95272deacce0"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<text><![CDATA[Género]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="470" y="20" width="70" height="20" uuid="3abe205c-cc45-4fb3-9661-8e81395add13"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<text><![CDATA[Idioma]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="560" y="20" width="80" height="20" uuid="b516f704-17e2-4a66-a97e-a1dda9c22714"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Calibri" size="12"/>
+				</textElement>
+				<text><![CDATA[Clasificación]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="56" splitType="Stretch">
+			<rectangle>
+				<reportElement mode="Transparent" x="-20" y="0" width="660" height="56" uuid="b9e3f8ee-e83a-41f7-810b-4c277eeacb3b"/>
+			</rectangle>
+			<textField>
+				<reportElement x="10" y="13" width="50" height="30" uuid="3cce4f3c-2158-4aa1-bfa5-312d50be98c8">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6c76e288-3a44-4375-a6e9-479db0a5a20e"/>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{id_pelicula}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="80" y="13" width="160" height="30" uuid="f31a1b9d-11a3-4386-b671-95c5971edb5a">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="38fbaaca-c467-4656-8e1d-b73d739a527c"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{titulo}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="250" y="13" width="110" height="30" uuid="499cfa6d-877c-4dd2-aa40-7351ebc94a6f">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="69934c9e-b3b0-4edf-a558-41fd5a707617"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{estudio_selec}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="370" y="13" width="90" height="30" uuid="6043902f-d43c-4c04-8c59-e88c02d49621">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="a95b35ea-9c18-4d9b-a7e7-12c42f689e6c"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{genero_selec}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="470" y="13" width="80" height="30" uuid="ce0e3320-bbfb-42dd-bec8-1280cef63298">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="67020f0b-0ce8-4338-85c6-07912d29da76"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{idioma_selec}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="560" y="13" width="80" height="30" uuid="47a78c01-086b-4ac8-a3f3-54e9294e7b8e">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="6bfccd1e-36ee-4b94-9c8d-9d2032ac455e"/>
+				</reportElement>
+				<textElement verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$F{clasif_selec}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<pageFooter>
+		<band height="53" splitType="Stretch">
+			<image>
+				<reportElement x="-11" y="20" width="210" height="30" uuid="038fb67c-7112-44af-be20-e453b1d47341"/>
+				<imageExpression><![CDATA["C:\\Users\\magali\\OneDrive\\Imagens\\Capturas de pantalla\\Captura de pantalla 2024-12-13 180128.png"]]></imageExpression>
+			</image>
+			<image>
+				<reportElement x="205" y="20" width="211" height="30" uuid="c83a39e5-9fea-4bbc-9674-d0bdc56bda2f"/>
+				<imageExpression><![CDATA["C:\\Users\\magali\\OneDrive\\Imagens\\Capturas de pantalla\\Captura de pantalla 2024-12-13 180128.png"]]></imageExpression>
+			</image>
+			<image>
+				<reportElement x="420" y="20" width="210" height="30" uuid="10b29655-e429-4285-8714-8cc91d101066"/>
+				<imageExpression><![CDATA["C:\\Users\\magali\\OneDrive\\Imagens\\Capturas de pantalla\\Captura de pantalla 2024-12-13 180128.png"]]></imageExpression>
+			</image>
+			<textField>
+				<reportElement x="592" y="0" width="29" height="20" uuid="cc8d6b1c-af13-4bf0-9c20-f173c998c9de"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+</jasperReport>
